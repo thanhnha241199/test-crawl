@@ -1,0 +1,223 @@
+[
+  {
+    "timestamp": "2025-06-17T12:15:52.239144",
+    "date": "2025-06-17",
+    "time": "12:15:52",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 112.57,
+      "medianParseTime": 48.0,
+      "fastestParse": 6,
+      "slowestParse": 431,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T12:16:52.493080",
+    "date": "2025-06-17",
+    "time": "12:16:52",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 108.61,
+      "medianParseTime": 49.0,
+      "fastestParse": 5,
+      "slowestParse": 454,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T12:25:31.800289",
+    "date": "2025-06-17",
+    "time": "12:25:31",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 104.39,
+      "medianParseTime": 42.5,
+      "fastestParse": 5,
+      "slowestParse": 412,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T12:28:54.613649",
+    "date": "2025-06-17",
+    "time": "12:28:54",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 114.48,
+      "medianParseTime": 46.5,
+      "fastestParse": 6,
+      "slowestParse": 544,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T14:49:04.224529",
+    "date": "2025-06-17",
+    "time": "14:49:04",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 42,
+      "failedCount": 4,
+      "successRate": 91.3,
+      "avgParseTime": 184.3,
+      "medianParseTime": 49.0,
+      "fastestParse": 6,
+      "slowestParse": 742,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T14:50:10.021164",
+    "date": "2025-06-17",
+    "time": "14:50:10",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 42,
+      "failedCount": 4,
+      "successRate": 91.3,
+      "avgParseTime": 107.96,
+      "medianParseTime": 47.5,
+      "fastestParse": 6,
+      "slowestParse": 426,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T14:52:17.667565",
+    "date": "2025-06-17",
+    "time": "14:52:17",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 42,
+      "failedCount": 4,
+      "successRate": 91.3,
+      "avgParseTime": 105.52,
+      "medianParseTime": 45.0,
+      "fastestParse": 6,
+      "slowestParse": 421,
+      "uniqueBrands": 39,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T14:52:58.874585",
+    "date": "2025-06-17",
+    "time": "14:52:58",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 104.02,
+      "medianParseTime": 43.0,
+      "fastestParse": 6,
+      "slowestParse": 423,
+      "uniqueBrands": 41,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T14:53:05.795668",
+    "date": "2025-06-17",
+    "time": "14:53:05",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 109.48,
+      "medianParseTime": 46.0,
+      "fastestParse": 6,
+      "slowestParse": 421,
+      "uniqueBrands": 41,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T15:47:48.312955",
+    "date": "2025-06-17",
+    "time": "15:47:48",
+    "summary": {
+      "totalFiles": 46,
+      "successCount": 44,
+      "failedCount": 2,
+      "successRate": 95.7,
+      "avgParseTime": 148.83,
+      "medianParseTime": 44.0,
+      "fastestParse": 6,
+      "slowestParse": 683,
+      "uniqueBrands": 41,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T21:33:45.547410",
+    "date": "2025-06-17",
+    "time": "21:33:45",
+    "summary": {
+      "totalFiles": 60,
+      "successCount": 58,
+      "failedCount": 2,
+      "successRate": 96.7,
+      "avgParseTime": 169.97,
+      "medianParseTime": 48.0,
+      "fastestParse": 5,
+      "slowestParse": 731,
+      "uniqueBrands": 52,
+      "medianImageCount": 3.0
+    }
+  },
+  {
+    "timestamp": "2025-06-17T21:40:17.806188",
+    "date": "2025-06-17",
+    "time": "21:40:17",
+    "summary": {
+      "totalFiles": 66,
+      "successCount": 64,
+      "failedCount": 2,
+      "successRate": 97.0,
+      "avgParseTime": 149.03,
+      "medianParseTime": 53.0,
+      "fastestParse": 4,
+      "slowestParse": 1094,
+      "uniqueBrands": 58,
+      "medianImageCount": 3.5
+    }
+  },
+  {
+    "timestamp": "2025-06-17T21:47:30.648992",
+    "date": "2025-06-17",
+    "time": "21:47:30",
+    "summary": {
+      "totalFiles": 91,
+      "successCount": 89,
+      "failedCount": 2,
+      "successRate": 97.8,
+      "avgParseTime": 159.13,
+      "medianParseTime": 40.0,
+      "fastestParse": 0,
+      "slowestParse": 4626,
+      "uniqueBrands": 83,
+      "medianImageCount": 2.0
+    }
+  }
+]
